@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 60" width="230" height="60">
+  <!-- NSS Bold Text -->
+  <text
+    x="2" y="50"
+    font-family="'Poppins', 'Arial Black', sans-serif"
+    font-weight="900"
+    font-size="54"
+    fill="#273C90"
+    letter-spacing="-2"
+  >NSS</text>
+
+  <!-- ── Icon Grid: 3 cols × 2 rows ── -->
+  <!-- Top-left: Teal filled circle -->
+  <circle cx="151" cy="15" r="13" fill="#58C7D8"/>
+
+  <!-- Top-middle: Pink 6-petal flower -->
+  <g transform="translate(179,15)">
+    <ellipse rx="5" ry="13" fill="#FFB7C5" transform="rotate(0)"/>
+    <ellipse rx="5" ry="13" fill="#FFB7C5" transform="rotate(60)"/>
+    <ellipse rx="5" ry="13" fill="#FFB7C5" transform="rotate(120)"/>
+    <circle r="5" fill="#FFB7C5"/>
+  </g>
+
+  <!-- Top-right: Navy rounded square + white 8-point asterisk -->
+  <rect x="193" y="2" width="26" height="26" rx="6" fill="#273C90"/>
+  <g transform="translate(206,15)" fill="white">
+    <rect x="-9" y="-1.5" width="18" height="3" rx="1.5"/>
+    <rect x="-9" y="-1.5" width="18" height="3" rx="1.5" transform="rotate(45)"/>
+    <rect x="-9" y="-1.5" width="18" height="3" rx="1.5" transform="rotate(90)"/>
+    <rect x="-9" y="-1.5" width="18" height="3" rx="1.5" transform="rotate(135)"/>
+  </g>
+
+  <!-- Bottom-left: Yellow rounded square + white 4-point star -->
+  <rect x="138" y="30" width="26" height="26" rx="6" fill="#FFD54F"/>
+  <polygon
+    points="151,31 153.5,39 162,39 155.5,44 158,52 151,47 144,52 146.5,44 140,39 148.5,39"
+    fill="white"
+  />
+
+  <!-- Bottom-middle: Orange 8-point spiky starburst -->
+  <polygon
+    points="179,30 181,36 186.5,31.5 183,37.5 189,37 184,41 189,44.5 183,44 186.5,50 181,45.5 179,51.5 177,45.5 171.5,50 175,44 169,44.5 174,41 169,37 175,37.5 171.5,31.5 177,36"
+    fill="#F26B2B"
+  />
+
+  <!-- Bottom-right: Navy rounded square + white right-arrow -->
+  <rect x="193" y="30" width="26" height="26" rx="6" fill="#273C90"/>
+  <path
+    d="M198 43 L212 43 M205 37 L212 43 L205 49"
+    stroke="white"
+    stroke-width="2.8"
+    fill="none"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
